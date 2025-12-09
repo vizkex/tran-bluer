@@ -1,0 +1,11 @@
+[package]
+name = "game"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+winit = "0.30"    0.30.12
+bevy = "0.14"    0.14.2   0.17.3
+[target.'cfg(target_os = "macos")'.dependencies]
+cocoa = "0.25"    0.25.0   0.26.1
+objc = "0.2"    0.2.7
+raw-window-handle = "0.6"    0.6.2                                                                                              11
